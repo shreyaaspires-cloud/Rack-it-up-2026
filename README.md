@@ -250,6 +250,12 @@ One-click Render Blueprint (Postgres + FastAPI + static frontend): click **Deplo
 - **Before exposing publicly:** set `ENVIRONMENT=production`, serve over HTTPS, rotate `DEMO_PASSWORD` or set `SEED_DEMO_USERS=false`, restrict `CORS_ORIGINS` to the deployed origin, and put the API behind a proxy that terminates TLS.
 - **Predictive maintenance is advisory.** It is a transparent rule-based risk score, not a trained failure model.
 
+## Development & Repository Setup
+
+The PortSync prototype was developed locally before being migrated to this dedicated repository for Rack It Up 2026. The initial baseline commit represents the consolidated import of the existing prototype rather than its complete development timeline.
+
+**Live Deployment:** [https://portsynprototype-two.vercel.app/](https://portsynprototype-two.vercel.app/)
+
 ## License
 
 Prototype for demonstration and hackathon use. Add a license before redistribution.

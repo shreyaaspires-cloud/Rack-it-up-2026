@@ -2,6 +2,8 @@
 
 **One Port. Every Resource. Intelligent Operations.**
 
+**Live Deployment:** [https://portsynprototype-two.vercel.app/](https://portsynprototype-two.vercel.app/)
+
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/shiv2007hk/PortSyn_Prototype)
 
 PortSync is a production-style smart port operations platform delivered as three connected experiences: a cinematic public website, a split-screen login/signup flow backed by real session authentication, and a dense operator workspace with a live operations dashboard, interactive digital twin, explainable resource allocation, container lifecycle, warehouse and dispatch control, what-if simulation, rule-based predictive maintenance and a grounded read-only assistant.
